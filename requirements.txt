@@ -1,0 +1,26 @@
+# Core
+langgraph
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+
+# LLM Provider
+langchain-openai
+langchain-google-genai
+
+# Notebook
+jupyter
+ipykernel
+ipython
+
+# For API Key Environment setup
+python-dotenv
+
+# Optional
+langgraph-checkpoint-sqlite
+fastapi
+uvicorn
+
+# Observability
+langsmith
